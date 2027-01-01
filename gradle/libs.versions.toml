@@ -2,7 +2,7 @@
 agp = "8.13.2"
 androidx-annotation = "1.11.0"
 androidx-annotation-experimental = "1.4.1"
-androidx-core = "1.13.1"
+androidx-core = "1.20.0"
 media3 = "1.5.1"
 libvlc = "3.6.5"
 
